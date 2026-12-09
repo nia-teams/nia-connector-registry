@@ -10,7 +10,18 @@
     "en": "Generate 3D models, worlds, PBR materials, and asset packs, and retrieve finished files from Mint projects. Account and asset access use Mint OAuth; generation consumes Credits."
   },
   "category": "design",
-  "tags": ["3d", "pbr", "asset-packs", "streamable-http"],
+  "tags": [
+    "3d",
+    "pbr",
+    "asset-packs",
+    "streamable-http"
+  ],
+  "icon": "icons/mint.png",
+  "examples": [
+    "帮我用 Mint 生成一个低多边形木质宝箱的 3D 模型（GLB）",
+    "查看我 Mint 账户里已有的项目列表和剩余 Credits",
+    "在 Mint 公共素材库里找几个适合做赛车的免费 CC0 3D 模型"
+  ],
   "homepage": "https://mcp.mint.gg",
   "auth": {
     "mode": "mcp-oauth",

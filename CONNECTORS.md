@@ -1,7 +1,7 @@
 <!-- Generated from dist/catalog.json by scripts/generate-connectors-md.mjs. -->
 # Connectors / 连接器
 
-475 connectors by category · 按分类浏览 475 个连接器
+476 connectors by category · 按分类浏览 476 个连接器
 
 ## Office / 办公协作 (37)
 
@@ -293,7 +293,7 @@
 | 数脉通 | ZMLA DataLink | `zmla-datalink` | `mcp` | `api-key` |
 | DuoPlus 云手机 | DuoPlus Cloud Phone | `duoplus-cloud-phone` | `mcp` | `mcp-oauth` |
 
-## Design & Creation / 设计与创作 (61)
+## Design & Creation / 设计与创作 (62)
 
 | 中文名称 | English name | ID | Kind / 类型 | Auth / 认证方式 |
 | --- | --- | --- | --- | --- |
@@ -355,6 +355,7 @@
 | Nova AI | Nova | `nova-ai` | `mcp` | `mcp-oauth` |
 | 百搭AI | Byteda AI | `byteda` | `mcp` | `api-key` |
 | Aholo Lux3D | Aholo Lux3D | `aholo-lux3d` | `mcp` | `nia-oauth` |
+| Mint 3D 资产 | Mint 3D Assets | `mint` | `mcp` | `mcp-oauth` |
 | NovAI Studio | NovAI Studio | `novai-studio` | `mcp` | `nia-oauth` |
 | Tripo 3D | Tripo 3D | `tripo-3d` | `mcp` | `nia-oauth` |
 | 易乎 yihook | yihook | `yihook` | `mcp` | `nia-oauth` |
